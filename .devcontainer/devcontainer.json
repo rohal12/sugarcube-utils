@@ -1,0 +1,27 @@
+{
+    "name": "Sugarcube Utils code environment",
+    "image": "mcr.microsoft.com/devcontainers/typescript-node:22-bookworm",
+    "features": {
+        "ghcr.io/devcontainers/features/node:1": {
+            "version": "22"
+        },
+        "ghcr.io/shyim/devcontainers-features/bun:0": {},
+        "ghcr.io/devcontainers/features/go:1": {}
+    },
+    "appPort": ["3002:3002"],
+    "postCreateCommand": "npm install -g @anthropic-ai/claude-code",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "heybourn.headwind",
+                "oderwat.indent-rainbow",
+                "vunguyentuan.vscode-postcss",
+                "esbenp.prettier-vscode",
+                "yoavbls.pretty-ts-errors",
+                "bradlc.vscode-tailwindcss",
+                "cyrusfirheir.twee3-language-tools",
+                "hirse.vscode-ungit"
+            ]
+        }
+    }
+}

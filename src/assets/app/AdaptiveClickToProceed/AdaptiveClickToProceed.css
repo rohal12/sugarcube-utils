@@ -1,0 +1,28 @@
+#passages > .passage p {
+  /*hide paragraphs by default - use opacity 0 so that the paragraphs still take up space */
+  opacity: 0;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+#passages > .passage p.visible {
+  opacity: 1;
+}
+
+/*  hide paragraphs that have been shown - display none so that the paragraphs dont take up space */
+#passages > .passage p.shown {
+  display: none;
+}
+
+/*  always show paragraphs with the class always_visible */
+#passages > .passage p.always_visible,
+#passages > .passage p.always_visible.shown,
+/* always show at least one paragraph */
+#passages > .passage p:nth-child(1 of :not(.shown)) {
+  display: block;
+  opacity: 1;
+}
+
+/* prevent scrollbar from appearing */
+body {
+  overflow-y: hidden;
+}

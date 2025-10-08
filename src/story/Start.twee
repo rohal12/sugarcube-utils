@@ -1,0 +1,56 @@
+:: StoryTitle
+SugarCube Utils
+
+:: StoryCaption
+SugarCube Utils
+Using version: <<= version.toString()>>
+
+:: Start metadata [metadata]
+{
+    "name": "Start",
+    "tags": ["Start", "Test"],
+    "text": "This is the start passage"
+}
+
+:: Start
+
+<h1>Hello World!</h1>
+
+Lorem, <span>ipsum dolor sit amet</span> consectetur adipisicing elit. Deleniti blanditiis esse fugiat. Veniam, dolorem, vel in obcaecati assumenda qui commodi, ducimus quas voluptate totam quos suscipit fugit sequi officia quidem.
+Necessitatibus nobis illum veritatis placeat voluptatem, consequatur, quae cum nihil sint nesciunt eligendi quisquam libero, quo hic ipsam maxime reprehenderit iusto nulla odio optio. Ipsam doloribus consequuntur dolores iste explicabo.
+Nam veniam impedit provident quod blanditiis, soluta culpa mollitia iste architecto voluptates sint odit est harum tempora voluptas? Ducimus ad cumque maiores dicta reprehenderit velit beatae commodi sequi quia voluptate!
+Quibusdam facere et illo. Fugit incidunt tenetur consectetur tempora maxime officia modi dolor voluptates nulla in consequuntur repudiandae sequi culpa consequatur placeat qui illum debitis quisquam quo, obcaecati quae laudantium?
+Ipsam dolorem aperiam repudiandae velit natus dicta ratione nostrum et nihil a, consequatur, numquam distinctio quidem. Sunt sit perferendis voluptatibus necessitatibus placeat, corrupti commodi eaque! Sunt id dolore velit aperiam?
+<<= Story.get("Start").metadata.text>>
+<<= Story.get("Empty").metadata.text ?? "No text">>
+[[ClickToProceed]]
+
+:: Empty
+this is an empty passage
+
+
+:: ClickToProceed [nobr]
+
+<h1>Adaptive Click to Proceed</h1>
+<p class="always_visible">
+<b>This</b> paragraph is always visible, because it has the class "always_visible"
+</p>
+<p>Paragraph 1: Lorem, <span>ipsum dolor sit amet</span> consectetur adipisicing elit. Deleniti blanditiis esse fugiat. Veniam, dolorem, vel in obcaecati assumenda qui commodi, ducimus quas voluptate totam quos suscipit fugit sequi officia quidem.
+Necessitatibus nobis illum veritatis placeat voluptatem, consequatur, quae cum nihil sint nesciunt eligendi quisquam libero, quo hic ipsam maxime reprehenderit iusto nulla odio optio. Ipsam doloribus consequuntur dolores iste explicabo.
+Nam veniam impedit provident quod blanditiis, soluta culpa mollitia iste architecto voluptates sint odit est harum tempora voluptas? Ducimus ad cumque maiores dicta reprehenderit velit beatae commodi sequi quia voluptate!
+Quibusdam facere et illo. Fugit incidunt tenetur consectetur tempora maxime officia modi dolor voluptates nulla in consequuntur repudiandae sequi culpa consequatur placeat qui illum debitis quisquam quo, obcaecati quae laudantium?
+Ipsam dolorem aperiam repudiandae velit natus dicta ratione nostrum et nihil a, consequatur, numquam distinctio quidem. Sunt sit perferendis voluptatibus necessitatibus placeat, corrupti commodi eaque! Sunt id dolore velit aperiam?</p>
+
+<p>Paragraph 2: Lorem, <span>ipsum dolor sit amet</span> consectetur adipisicing elit. Deleniti blanditiis esse fugiat. Veniam, dolorem, vel in obcaecati assumenda qui commodi, ducimus quas voluptate totam quos suscipit fugit sequi officia quidem.
+Necessitatibus nobis illum veritatis placeat voluptatem, consequatur, quae cum nihil sint nesciunt eligendi quisquam libero, quo hic ipsam maxime reprehenderit iusto nulla odio optio. Ipsam doloribus consequuntur dolores iste explicabo.
+Nam veniam impedit provident quod blanditiis, soluta culpa mollitia iste architecto voluptates sint odit est harum tempora voluptas? Ducimus ad cumque maiores dicta reprehenderit velit beatae commodi sequi quia voluptate!
+Quibusdam facere et illo. Fugit incidunt tenetur consectetur tempora maxime officia modi dolor voluptates nulla in consequuntur repudiandae sequi culpa consequatur placeat qui illum debitis quisquam quo, obcaecati quae laudantium?
+Ipsam dolorem aperiam repudiandae velit natus dicta ratione nostrum et nihil a, consequatur, numquam distinctio quidem. Sunt sit perferendis voluptatibus necessitatibus placeat, corrupti commodi eaque! Sunt id dolore velit aperiam?</p>
+
+<p>Paragraph 3: Lorem, <span>ipsum dolor sit amet</span> consectetur adipisicing elit. Deleniti blanditiis esse fugiat. Veniam, dolorem, vel in obcaecati assumenda qui commodi, ducimus quas voluptate totam quos suscipit fugit sequi officia quidem.
+Necessitatibus nobis illum veritatis placeat voluptatem, consequatur, quae cum nihil sint nesciunt eligendi quisquam libero, quo hic ipsam maxime reprehenderit iusto nulla odio optio. Ipsam doloribus consequuntur dolores iste explicabo.
+Nam veniam impedit provident quod blanditiis, soluta culpa mollitia iste architecto voluptates sint odit est harum tempora voluptas? Ducimus ad cumque maiores dicta reprehenderit velit beatae commodi sequi quia voluptate!
+Quibusdam facere et illo. Fugit incidunt tenetur consectetur tempora maxime officia modi dolor voluptates nulla in consequuntur repudiandae sequi culpa consequatur placeat qui illum debitis quisquam quo, obcaecati quae laudantium?
+Ipsam dolorem aperiam repudiandae velit natus dicta ratione nostrum et nihil a, consequatur, numquam distinctio quidem. Sunt sit perferendis voluptatibus necessitatibus placeat, corrupti commodi eaque! Sunt id dolore velit aperiam?</p>
+
+[[Go back to Start|Start]]
